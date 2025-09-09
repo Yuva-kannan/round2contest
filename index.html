@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crime Investigation Crossword</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f3f3f3;
+    }
+    h1 {
+      margin: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(5, 60px);
+      grid-template-rows: repeat(3, 60px);
+      gap: 5px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .cell {
+      background: #fff;
+      border: 2px solid #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 18px;
+      transition: 0.2s;
+    }
+    .cell:hover {
+      background: #d6eaff;
+    }
+    #question-box {
+      margin-top: 30px;
+      padding: 15px;
+      background: #fff;
+      display: inline-block;
+      border: 2px solid #000;
+      border-radius: 10px;
+      min-width: 320px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Crime Investigation: Round 2</h1>
+
+  <div class="grid">
+    <div class="cell" onclick="showQuestion(1)">1</div>
+    <div class="cell" onclick="showQuestion(2)">2</div>
+    <div class="cell" onclick="showQuestion(3)">3</div>
+    <div class="cell" onclick="showQuestion(4)">4</div>
+    <div class="cell" onclick="showQuestion(5)">5</div>
+    <div class="cell" onclick="showQuestion(6)">6</div>
+    <div class="cell" onclick="showQuestion(7)">7</div>
+    <div class="cell" onclick="showQuestion(8)">8</div>
+    <div class="cell" onclick="showQuestion(9)">9</div>
+    <div class="cell" onclick="showQuestion(10)">10</div>
+    <div class="cell" onclick="showQuestion(11)">11</div>
+    <div class="cell" onclick="showQuestion(12)">12</div>
+    <div class="cell" onclick="showQuestion(13)">13</div>
+    <div class="cell" onclick="showQuestion(14)">14</div>
+    <div class="cell" onclick="showQuestion(15)">15</div>
+  </div>
+
+  <div id="question-box">
+    <h3>Click a number to see your question</h3>
+    <p id="question"></p>
+  </div>
+
+  <script>
+    const questions = {
+      1: "A company name that sounds like it deals with both technology and core strength",
+      2: "Rearrange the letters to find a medical term OYSTHRCEMOTA",
+      3: "How many liked the big news?",
+      4: "Is she dead in hospital?",
+      5: "Even prime number multiplied by the 5th multiple of 2 leads to",
+      6: "City listed in the hospital letterhead",
+      7: "Index of 0s in Ketzia's id starting from C",
+      8: "Who received the mail?",
+      9: "Who is more technical?",
+      10: "The city where Ketzia mentioned that she would soon begin her professional journey",
+      11: "The subject of the mail",
+      12: "The supervising caretaker's job title listed as",
+      13: "Ketzia received two gifts on the same date - one from life and one from her career. What special day was it?",
+      14: "Aurora gained hands-on experience in ______",
+      15: "What is the average of the duration of the surgery?" 
+    };
+
+    function showQuestion(num) {
+      document.getElementById("question").textContent = questions[num];
+    }
+  </script>
+
+</body>
+</html>
